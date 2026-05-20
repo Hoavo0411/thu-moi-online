@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="weather-style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard">
+      <h1>🌤️ Weather Dashboard</h1>
+      
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Enter city name..." 
+          autocomplete="off"
+        >
+        <button onclick="searchWeather()">Search</button>
+      </div>
+
+      <div id="errorMessage" class="error-message"></div>
+
+      <!-- Current Weather Section -->
+      <div id="currentWeatherSection" class="weather-section hidden">
+        <div class="current-weather">
+          <div class="city-info">
+            <h2 id="cityName"></h2>
+            <p id="weatherDescription"></p>
+          </div>
+          <div class="temperature-display">
+            <span id="temperature" class="temp-main"></span>
+            <span class="temp-unit">°C</span>
+          </div>
+          <img id="weatherIcon" src="" alt="Weather Icon" class="weather-icon">
+        </div>
+
+        <div class="weather-details">
+          <div class="detail-box">
+            <span class="label">Feels Like</span>
+            <span id="feelsLike" class="value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Humidity</span>
+            <span id="humidity" class="value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Pressure</span>
+            <span id="pressure" class="value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Wind Speed</span>
+            <span id="windSpeed" class="value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Visibility</span>
+            <span id="visibility" class="value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="label">Cloudiness</span>
+            <span id="cloudiness" class="value"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-Day Forecast Section -->
+      <div id="forecastSection" class="weather-section hidden">
+        <h3>5-Day Forecast</h3>
+        <div class="forecast-container" id="forecastContainer"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="weather-script.js"></script>
+</body>
+</html>
